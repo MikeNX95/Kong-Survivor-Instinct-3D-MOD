@@ -2,7 +2,8 @@
 
 A stereoscopic 3D mod for **Kong: Survivor Instinct** (Unity Engine) that adds support for a wide range of 3D displays and autostereoscopic hardware, complete with an on-the-fly in-game overlay menu.
 
-![Kong: Survivor Instinct 3D MOD Preview](./assets/gameplay-3d-preview.png)
+<img width="1376" height="768" alt="Gemini_Generated_Image_ooqhboooqhboooqh" src="https://github.com/user-attachments/assets/ed3067b3-7ca6-4efb-86d6-5ad3ee26ace8" />
+
 
 ## ✨ Features
 
@@ -30,4 +31,3 @@ A stereoscopic 3D mod for **Kong: Survivor Instinct** (Unity Engine) that adds s
 | **`Insert`** | Toggle the in-game 3D overlay menu |
 | **`Ctrl + F11`** | Cycle through available 3D output modes |
 
-> **Note:** Update the `./assets/...` paths above with your actual repository image filenames or release links before pushing.
