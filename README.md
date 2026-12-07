@@ -4,7 +4,6 @@ A stereoscopic 3D mod for **Kong: Survivor Instinct** (Unity Engine) that adds s
 
 <img width="1376" height="768" alt="Gemini_Generated_Image_ooqhboooqhboooqh" src="https://github.com/user-attachments/assets/ed3067b3-7ca6-4efb-86d6-5ad3ee26ace8" />
 
-
 ## ✨ Features
 
 - **Universal 3D Display Support:**
@@ -23,8 +22,7 @@ A stereoscopic 3D mod for **Kong: Survivor Instinct** (Unity Engine) that adds s
 3. *(Optional — LeiaSR Displays Only)* Copy `leiasr_shim.dll` into the same directory next to `game.exe`, then select output mode **7**.
 4. Launch the game and press **`Insert`** on your keyboard to open the overlay menu.
 
-<img width="1376" height="768" alt="Gemini_Generated_Image_ooqhboooqhboooqh" src="https://github.com/user-attachments/assets/14565a7e-7ff2-4ddc-a7c1-3a4b373f06eb" />
-
+<img width="1305" height="1790" alt="Screenshot 2026-12-07 041327" src="https://github.com/user-attachments/assets/c8ccaf99-25bf-4ff2-8754-546d8f234134" />
 
 ## 🎮 Controls & Shortcuts
 
