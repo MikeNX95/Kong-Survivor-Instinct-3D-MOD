@@ -15,7 +15,6 @@ A stereoscopic 3D mod for **Kong: Survivor Instinct** (Unity Engine) that adds s
   - **LeiaSR:** Native hardware support
 - **In-Game Overlay:** Adjust stereoscopic 3D settings, depth, and output modes in real time using the built-in menu.
 
-[![Support on Ko-fi](./assets/kofi-support.png)](https://ko-fi.com/mikenx95#instant-signup-modal)
 
 ## 📦 Installation
 
@@ -23,6 +22,9 @@ A stereoscopic 3D mod for **Kong: Survivor Instinct** (Unity Engine) that adds s
 2. Copy all extracted files directly into your main game installation directory (next to `MonsterVerse.exe` / `game.exe`).
 3. *(Optional — LeiaSR Displays Only)* Copy `leiasr_shim.dll` into the same directory next to `game.exe`, then select output mode **7**.
 4. Launch the game and press **`Insert`** on your keyboard to open the overlay menu.
+
+<img width="1376" height="768" alt="Gemini_Generated_Image_ooqhboooqhboooqh" src="https://github.com/user-attachments/assets/14565a7e-7ff2-4ddc-a7c1-3a4b373f06eb" />
+
 
 ## 🎮 Controls & Shortcuts
 
